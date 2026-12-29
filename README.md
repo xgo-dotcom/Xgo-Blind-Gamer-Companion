@@ -1,7 +1,7 @@
 # Xgo Blind Gamer Companion — Accessible Game Helper
 
 **By Joel Garland — Xgo AI**
-**Price: US$19 one-off. Demo / educational only.**
+**Price: A$20/month subscription. Demo / educational only.**
 
 ## What it is
 
@@ -92,7 +92,7 @@ No typing is needed. The big buttons do everything.
 
 ## Price
 
-**US$19 one-off.** For the buyer's own use. No subscription.
+**A$20/month subscription.** For the buyer's own use. Subscription only.
 No API key needed. No guarantee of sales, income, or results.
 
 
@@ -104,7 +104,7 @@ No API key needed. No guarantee of sales, income, or results.
 - Realistic presentation: no DEMO badges or banners in the visible app; sample data uses plausible names and numbers.
 - Every button, page and demo re-tested; small bugs fixed.
 - Honest limits stay in this README (and API.md where there is one): what needs the buyer's own account or API key to go live, and what runs locally on sample data.
-- Price unchanged: US$19 one-off.
+- Subscription only: A$20/month.
 
 ## What's new in v1.3.2 (Dec 2026)
 
@@ -122,7 +122,7 @@ Gemini is Google's multimodal AI — Gemini 3.8 Flash by default (text/image/aud
 
 No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro. Updated Dec 2026.
 
-**Honest limits:** Xgo does not beat Gemini on raw capability, model size, or scale. What this product offers instead: a simple offline demo, a one-off price with no subscription, and an app made to help people. Gemini is a separate Google service with its own terms, pricing and limits.
+**Honest limits:** Xgo does not beat Gemini on raw capability, model size, or scale. What this product offers instead: a simple offline demo, a subscription price with subscription only, and an app made to help people. Gemini is a separate Google service with its own terms, pricing and limits.
 
 ## Future-proofing (v1.3.0 — Dec 2026)
 
@@ -140,3 +140,12 @@ No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro.
 - How to use: open the main HTML file, use the left rail to jump to top / specifications / limits, follow the in-app steps.
 - Guide picture (`guide.png`) and promo video (`promo.mp4`) live in the GitHub package where published.
 - © Joel Garland / Xgo — All Rights Reserved. Ask first before coding: open an issue, pull request only, at least 1 approval, moelzy merges.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
